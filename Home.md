@@ -1,4 +1,4 @@
-Reason why we use a new architecture for our app development.
+Reason why we use a new architecture for our app development is as below.
 
 We were working on a single module for all functions.
 
